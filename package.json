@@ -1,0 +1,41 @@
+{
+  "name": "jarvis-music",
+  "version": "1.0.0",
+  "description": "A private JARVIS-inspired desktop shell for the official YouTube Music player.",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis",
+    "build:win:dir": "electron-builder --win dir"
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  },
+  "overrides": {
+    "minimatch": "^11.0.8",
+    "semver": "^7.8.6",
+    "tar": "^8.2.1"
+  },
+  "build": {
+    "appId": "com.cun3m14.jarvismusic",
+    "productName": "JARVIS Music",
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "index.html",
+      "renderer.js",
+      "styles.css",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
