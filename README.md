@@ -2,6 +2,8 @@
 
 A private Windows desktop shell with a JARVIS-inspired interface around the official YouTube Music website.
 
+**[Download JARVIS Music for Windows (ZIP)](https://pixorafilms.de/downloads/?action=download&file=Jarvis_youtube_music_v1.zip)**
+
 ## Requirements
 
 - Windows 10 or later
